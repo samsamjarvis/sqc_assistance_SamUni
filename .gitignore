@@ -1,0 +1,42 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+logs/
+*.log
+
+# Data files (داده‌های خام و خروجی)
+data/raw/*.csv
+data/processed/
+data/output/
+
+# Model files (فایل مدل حجیم)
+ai/model/model.pt
+*.pt
+
+# Build outputs (خروجی PyInstaller)
+build/
+dist/
+*.spec
+installer/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
